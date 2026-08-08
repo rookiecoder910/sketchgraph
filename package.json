@@ -1,0 +1,30 @@
+{
+  "name": "sketchgraph",
+  "version": "0.1.0",
+  "description": "Sketchgraph - a hand-drawn flowgraph editor (desktop prototype)",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "32.2.0",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.sketchgraph.app",
+    "productName": "Sketchgraph",
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "css/**/*",
+      "js/**/*"
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
